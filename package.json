@@ -33,6 +33,8 @@
   },
   "scripts": {
     "start": "expo start",
+    "dev": "expo start --dev-client",
+    "start_clean": "expo start --clear",
     "reset-project": "node ./scripts/reset-project.js",
     "android": "expo start --android",
     "ios": "expo start --ios",
